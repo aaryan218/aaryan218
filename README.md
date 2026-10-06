@@ -32,7 +32,7 @@ I focus on building practical machine learning systems with strong emphasis on:
 * Reliable machine learning pipelines
 * Mathematical understanding of models
 * Reproducible workflows
-* Clean engineering practices
+* Clean engineering practices 
 
 My approach is implementation-first — understanding systems internally instead of relying only on abstractions.
 
