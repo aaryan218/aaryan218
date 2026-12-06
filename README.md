@@ -1,4 +1,5 @@
- <div align="center">
+
+<div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:050816,30:0f3460,70:0077b6,100:00d9ff&height=250&section=header&text=AARYAN%20BARTHWAL&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=AI%20ENGINEERING%20%7C%20MACHINE%20LEARNING%20%7C%20DATA%20SCIENCE&descAlignY=57&descSize=16&descColor=8eeaff" width="100%"/>
 
@@ -24,6 +25,7 @@
 
 ```python
 class AaryanBarthwal:
+
     def __init__(self):
         self.name = "Aaryan Barthwal"
         self.education = "B.Tech Computer Science & AI"
@@ -67,7 +69,7 @@ My work revolves around understanding algorithms mathematically, implementing ML
 
 ### Data Science & Machine Learning
 
-<img src="https://go-skill-icons.vercel.app/api/icons?i=numpy,pandas,scikitlearn,matplotlib,seaborn,scipy,statsmodels" />
+<img src="https://go-skill-icons.vercel.app/api/icons?i=numpy,pandas,scikitlearn,matplotlib,seaborn,scipy,mlflow" />
 
 ### Deep Learning & AI
 
@@ -77,13 +79,23 @@ My work revolves around understanding algorithms mathematically, implementing ML
 
 <img src="https://skillicons.dev/icons?i=fastapi,flask,nodejs,express,react,tailwind" />
 
+### APIs & Messaging Systems
+
+<img src="https://go-skill-icons.vercel.app/api/icons?i=graphql,rabbitmq,kafka" />
+
 ### Databases & Data Engineering
 
 <img src="https://skillicons.dev/icons?i=postgres,mysql,redis" />
 
-### Development & Tools
+<img src="https://go-skill-icons.vercel.app/api/icons?i=cassandra" />
+
+### Development, DevOps & Infrastructure
 
 <img src="https://skillicons.dev/icons?i=git,github,vscode,anaconda,docker,linux,bash,postman" />
+
+### Project Management & Collaboration
+
+<img src="https://go-skill-icons.vercel.app/api/icons?i=jira" />
 
 </div>
 
@@ -96,6 +108,7 @@ My work revolves around understanding algorithms mathematically, implementing ML
 <td width="50%" valign="top">
 
 ### Machine Learning
+
 - Algorithm implementation using NumPy
 - Feature engineering
 - Model evaluation and validation
@@ -107,6 +120,7 @@ My work revolves around understanding algorithms mathematically, implementing ML
 <td width="50%" valign="top">
 
 ### Data Science
+
 - Exploratory Data Analysis
 - Statistical analysis
 - Data preprocessing
@@ -120,6 +134,7 @@ My work revolves around understanding algorithms mathematically, implementing ML
 <td width="50%" valign="top">
 
 ### AI Engineering
+
 - Neural networks
 - Natural Language Processing
 - Generative AI
@@ -130,12 +145,14 @@ My work revolves around understanding algorithms mathematically, implementing ML
 </td>
 <td width="50%" valign="top">
 
-### Software Engineering
+### Software & Systems Engineering
+
 - REST API development
+- GraphQL APIs
 - Backend architecture
-- Database design
-- Modular Python applications
-- Git-based workflows
+- Event-driven architecture
+- Message queues and streaming
+- Distributed databases
 - Deployment and infrastructure
 
 </td>
@@ -146,9 +163,8 @@ My work revolves around understanding algorithms mathematically, implementing ML
 
 ## Featured Projects
 
-
-
 ### 01. InsightAI
+
 **AI-Powered Data Science Platform**
 
 An open-source platform exploring how AI can simplify enterprise data analysis and machine learning workflows.
@@ -164,6 +180,7 @@ An open-source platform exploring how AI can simplify enterprise data analysis a
 [View Repository](https://github.com/aaryan218/insightai-platform)
 
 ### 02. FLUX
+
 **Community-Driven Social Platform**
 
 A platform focused on user-generated content and community interaction, supporting text, images and video.
@@ -177,7 +194,8 @@ A platform focused on user-generated content and community interaction, supporti
 
 [View Repository](https://github.com/aaryan218/FLUX)
 
-### 0. ML From Scratch
+### 03. ML From Scratch
+
 **Understanding Machine Learning Internals**
 
 Experimenting with machine learning and neural network components through NumPy-based implementations.
@@ -216,7 +234,7 @@ Experimenting with machine learning and neural network components through NumPy-
 
 <div align="center">
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=17&duration=2500&pause=800&color=00D9FF&center=true&vCenter=true&width=650&lines=Advanced+Machine+Learning;Deep+Learning+Architectures;Generative+AI+Systems;LLM+Application+Development;MLOps+%26+AI+Infrastructure;Scalable+Data+Pipelines" />
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=17&duration=2500&pause=800&color=00D9FF&center=true&vCenter=true&width=750&lines=Advanced+Machine+Learning;Deep+Learning+Architectures;Generative+AI+Systems;LLM+Application+Development;MLOps+%26+AI+Infrastructure;Scalable+Data+Pipelines;Distributed+Systems+%26+Messaging" />
 
 </div>
 
@@ -239,8 +257,6 @@ Experimenting with machine learning and neural network components through NumPy-
 </a>
 
 <br/><br/>
-
-
 
 **Building. Experimenting. Understanding. Engineering.**
 
